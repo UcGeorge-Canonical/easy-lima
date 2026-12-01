@@ -3,9 +3,9 @@ module github.com/UcGeorge-Canonical/easy-lima
 go 1.26.0
 
 require (
-	charm.land/bubbletea/v2 v2.1.2
+	charm.land/bubbletea/v2 v2.2.0
 	github.com/BurntSushi/toml v1.6.0
-	github.com/charmbracelet/x/ansi v0.11.9
+	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/ncruces/go-sqlite3 v0.37.0
 	golang.org/x/sys v0.50.0
 )
